@@ -1,0 +1,45 @@
+{
+  "name": "Product Review Template",
+  "type": "ugc_review",
+  "structure": {
+    "hook": {
+      "duration": "0-2s",
+      "examples": [
+        "Tried this for 30 days...",
+        "The one thing nobody tells you about...",
+        "I was skeptical until..."
+      ]
+    },
+    "value_proposition": {
+      "duration": "2-8s",
+      "elements": [
+        "Key benefit demonstration",
+        "Personal experience",
+        "Specific results"
+      ]
+    },
+    "call_to_action": {
+      "duration": "8-15s",
+      "examples": [
+        "Link in bio for [benefit]",
+        "Swipe up to [action]",
+        "Save this for later"
+      ]
+    }
+  },
+  "video_settings": {
+    "template": "base/ugc/lifestyle",
+    "style": "natural",
+    "captionPosition": "center",
+    "voiceId": "elevenlabs/eleven_multilingual_v2/FGY2WhTYpPnrIDTdsKH5"
+  },
+  "caption_template": {
+    "structure": [
+      "Hook statement",
+      "Value proposition",
+      "Call to action",
+      "3-5 relevant hashtags"
+    ],
+    "example": "Transform your [problem] with this game-changing [product]. After 30 days of use, I noticed [specific result]. Link in bio to try it yourself! #ProductReview #UserExperience #AuthenticReview"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "script": {
+    "hook": "I never thought a simple morning routine could change everything...",
+    "main_content": "But after using this wellness tracker for 30 days, my energy levels doubled, stress decreased by 40%, and I finally got my sleep schedule on track. The best part? It takes just 2 minutes to check in each morning.",
+    "call_to_action": "Tap the link to transform your mornings. Limited time offer - 20% off today only!",
+    "timing": {
+      "hook": "0-2s",
+      "main_content": "2-10s",
+      "call_to_action": "10-15s"
+    }
+  },
+  "caption": "Struggling with morning motivation? This wellness tracker changed my entire routine. From chaos to calm in just 30 days - tap the link to start your transformation! #WellnessJourney #MorningRoutine #HealthyLifestyle",
+  "video_settings": {
+    "template": "base/ugc/lifestyle",
+    "style": "natural",
+    "transitions": "smooth",
+    "pacing": "energetic"
+  }
+}
