@@ -118,22 +118,6 @@ Detailed configuration options can be found in [docs/configuration.md](docs/conf
 
 Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
 
-## 📫 Support
+<img width="1075" height="514" alt="Screenshot 2025-08-25 at 10 32 14" src="https://github.com/user-attachments/assets/ff134151-803a-4ee2-a326-cda3d8bddfa5" />
 
-For support:
-1. Check the [documentation](docs/)
-2. Open an [issue](../../issues)
-3. Contact Blotato support through their website
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- [Blotato](https://www.blotato.com) for their excellent API
-- [n8n](https://n8n.io) for the workflow automation platform
-- All contributors and users of this workflow
-
----
-Made with ❤️ for content creators worldwide
